@@ -1,16 +1,57 @@
 {
-  "release_microphone_while_idle": true,
-  "sound_effects": true,
-  "sound_effect_volume": 0.5,
-  "sound_theme": "classic",
-  "microphone": null,
   "avoid_bluetooth_microphone": true,
-  "recording_audio_behavior": "duck",
-  "recording_duck_volume": 0.2,
-  "pause_browser_media": false,
-  "double_tap_lock": true,
-  "double_tap_only": false,
-  "shortcut_mode": "hold",
+  "cancel_hotkey": {
+    "keys": [
+      {
+        "code": 53,
+        "label": "Esc"
+      }
+    ]
+  },
+  "capture": {
+    "bundle_days": 30,
+    "capsule_flow": "list",
+    "enabled": true,
+    "folder": null,
+    "hotkey": {
+      "keys": [
+        {
+          "modifier": "option",
+          "side": "any"
+        },
+        {
+          "modifier": "shift",
+          "side": "any"
+        },
+        {
+          "code": 1,
+          "label": "S"
+        }
+      ]
+    },
+    "media_days": 7,
+    "replay_hotkey": null,
+    "routing": {
+      "agentHost": null,
+      "agentOpencode": null,
+      "aliases": {},
+      "apps": {},
+      "autoSend": "rules",
+      "delivery": "steer",
+      "jev": null,
+      "jevApiKey": null,
+      "jevRouting": false,
+      "refusedRules": [],
+      "sendCaptures": true,
+      "servers": {},
+      "sites": {},
+      "smartRouting": false,
+      "terminals": {},
+      "undoWindowSec": null
+    },
+    "show_overlays_in_recordings": false,
+    "transcriber": "parakeet"
+  },
   "dictation_hotkey": {
     "keys": [
       {
@@ -19,49 +60,18 @@
       }
     ]
   },
-  "paste_last_hotkey": {
-    "keys": [
-      {
-        "modifier": "option",
-        "side": "any"
-      },
-      {
-        "modifier": "shift",
-        "side": "any"
-      },
-      {
-        "code": 9,
-        "label": "V"
-      }
-    ]
-  },
-  "raw_dictation_hotkey": null,
-  "second_dictation_hotkey": null,
-  "show_dock_icon": false,
-  "transcription": {
-    "model": "whisper_large_v3_turbo",
-    "language": "ja"
-  },
-  "transcription_device": "auto",
-  "transcription_recents": [
-    {
-      "model": "parakeet_unified_en",
-      "language": "en"
-    },
-    {
-      "model": "whisper_large_v3_turbo",
-      "language": "ja"
-    }
-  ],
-  "keyboard_model_switching": {
-    "enabled": false,
-    "mappings": {}
-  },
   "dictation_processing": {
     "default_mode": {
-      "name": "Global",
       "applications": [],
       "browser_hosts": [],
+      "name": "Global",
+      "post_processing": {
+        "deadline_seconds": 30,
+        "enabled": false,
+        "model": null,
+        "prompt": "Rewrite the transcript into clear, natural text while preserving the speaker's intended meaning.",
+        "variant": null
+      },
       "replacements": [
         {
           "matched_phrase": "プレキシ",
@@ -492,122 +502,264 @@
           "output": "Click to Call"
         }
       ],
-      "transformations": [],
-      "post_processing": {
-        "enabled": false,
-        "prompt": "Rewrite the transcript into clear, natural text while preserving the speaker's intended meaning.",
-        "model": null,
-        "variant": null,
-        "deadline_seconds": 30
-      }
+      "transformations": []
     },
     "modes": []
   },
+  "double_tap_lock": true,
+  "double_tap_only": false,
+  "enable_on_launch": true,
+  "experimental": {
+    "hex_microphone": false,
+    "hex_microphone_comfort_noise": true,
+    "hex_microphone_mode": "muffled",
+    "hex_microphone_strength": 1.0
+  },
+  "extra_dictation_hotkeys": [],
+  "gnome_keyboard_shortcuts": false,
   "history_retention": "week",
-  "meetings": {
+  "indicator_position": "bottom",
+  "keyboard_model_switching": {
     "enabled": false,
-    "output_folder": null,
-    "summarize_with_apple_intelligence": true,
-    "summarize_with_opencode": false,
-    "show_recording_indicator": true,
-    "recording_indicator_corner": "top_right",
-    "providers": [],
+    "mappings": {}
+  },
+  "labs": {
+    "annotate_agent_install": false,
+    "annotate_agent_tools": false,
+    "annotate_pointer_screen": false,
+    "annotate_replay": false,
+    "api_processing": false,
+    "api_timestamps": false,
+    "app_model_switching": false,
+    "appearance": false,
+    "appearance_theme": "system",
+    "benchmark_details": false,
+    "calendar_bulk_select": false,
+    "calendar_menu": false,
+    "caps_lock_dictation": false,
+    "caps_lock_light": "steady",
+    "clean_up_with_apple_intelligence": false,
+    "clipboard_phrase": false,
+    "clipboard_phrase_text": "my clipboard",
+    "confirm_long_cancels": false,
+    "copy_capture_zip": false,
+    "copy_dictation_audio": false,
+    "copy_only": false,
+    "cursor_context": false,
+    "dictation_style": false,
+    "dictation_style_choice": "polished",
+    "double_tap_modifiers": false,
+    "drop_transcribe": false,
+    "failure_notices": false,
+    "faster_live_text": false,
+    "filler_words": false,
+    "gnome_annotate": false,
+    "gnome_clipboard_restore": false,
+    "gnome_meeting_capsules": false,
+    "hide_menu_bar_icon": false,
+    "history_stats": false,
+    "history_stats_strip": false,
+    "hold_through_keys": false,
+    "hud_bottom_gap": 24,
+    "hud_height": false,
+    "indicator_follows_mouse": false,
+    "k_quant_models": false,
+    "keep_microphone_open": false,
+    "keep_microphone_open_seconds": 60,
+    "keep_on_clipboard": false,
+    "keep_recordings": false,
+    "learn_from_corrections": false,
+    "live_chapters": false,
+    "live_text": false,
+    "live_typing": false,
+    "meeting_audio_source": false,
+    "meeting_audio_source_choice": "all",
+    "meeting_import": false,
+    "meeting_indicator_display": false,
+    "meeting_microphone_mute": false,
+    "microphone_key": false,
+    "middle_mouse_dictation": false,
+    "model_in_place": false,
+    "model_switch_shortcut": false,
+    "modes_editor": false,
+    "more_dictation_shortcuts": false,
+    "mouse_shortcuts": false,
+    "neutral_voice": false,
+    "notch_indicator": false,
+    "opencode_in_wsl": false,
+    "output_fixes": false,
+    "parakeet_ultra": false,
+    "paste_last_picker": false,
+    "pause_menu": false,
+    "picker_downloaded": false,
+    "picker_sort_filter": false,
+    "playground": false,
+    "recent_dictations": false,
+    "restore_shortcut_default": false,
+    "return_to_app": false,
+    "screen_vocabulary": false,
+    "screenshots": false,
+    "second_dictation_shortcut": false,
+    "section_key_alone": false,
+    "sided_modifier_chords": false,
+    "signature": false,
+    "signature_text": "Sent from Hex",
+    "skip_pauses": false,
+    "smart_spacing": false,
+    "speakers_only": false,
+    "spoken_formatting": false,
+    "spoken_symbols": false,
+    "standalone_special_keys": false,
+    "stop_any_call_recording": false,
+    "stop_phrase": false,
+    "stop_phrase_text": "stop dictation",
+    "subtitle_export": false,
+    "tap_or_hold": false,
+    "terminal_paste_shortcut": false,
+    "transcript_edits": false,
+    "typed_text": false,
+    "unload_idle": false,
+    "unload_idle_minutes": 15,
+    "vocabulary_biasing": false,
+    "vocabulary_files": false,
+    "vocabulary_menu": false,
+    "voice_isolation": false,
+    "voice_prompt": false,
+    "voice_prompt_phrase": "rewrite this",
+    "yolo_mode": false,
+    "yolo_mode_apps": []
+  },
+  "meetings": {
     "calendar": {
       "connected": false,
       "excluded_calendars": [],
-      "remind": true,
-      "lead_minutes": 1
-    }
+      "lead_minutes": 1,
+      "remind": true
+    },
+    "default_policy": "ask",
+    "enabled": false,
+    "export": {
+      "descriptive_filenames": false,
+      "notes_file": false
+    },
+    "output_folder": null,
+    "providers": [],
+    "recording_indicator_corner": "top_right",
+    "show_recording_indicator": true,
+    "stop_when_call_ends": false,
+    "summaries": "mac"
   },
-  "capture": {
-    "enabled": true,
+  "microphone": null,
+  "migrations": [
+    "streaming-english-model",
+    "annotate-on-by-default",
+    "anomaly-hex-identity",
+    "meeting-retention-default",
+    "scrawl-capture-settings",
+    "scrawl-routing-settings",
+    "meeting-summaries-choice",
+    "meeting-labs-settings",
+    "yearly-stats-merge"
+  ],
+  "model_switch_hotkey": null,
+  "model_switch_other": null,
+  "paste_last_hotkey": {
+    "keys": [
+      {
+        "modifier": "option",
+        "side": "any"
+      },
+      {
+        "modifier": "shift",
+        "side": "any"
+      },
+      {
+        "code": 9,
+        "label": "V"
+      }
+    ]
+  },
+  "paste_with_shift": false,
+  "pause_browser_media": false,
+  "raw_dictation_hotkey": null,
+  "recording_audio_behavior": "duck",
+  "recording_duck_volume": 0.2,
+  "release_microphone_while_idle": true,
+  "screenshots": {
+    "export_folder": null,
+    "export_size": "original",
+    "folder": null,
+    "frame_rate": 30,
     "hotkey": {
       "keys": [
-        {
-          "modifier": "option",
-          "side": "any"
-        },
         {
           "modifier": "shift",
           "side": "any"
         },
         {
-          "code": 1,
-          "label": "S"
+          "modifier": "command",
+          "side": "any"
+        },
+        {
+          "code": 21,
+          "label": "4"
         }
       ]
     },
-    "transcriber": "parakeet",
-    "folder": null,
-    "media_days": 7,
-    "bundle_days": 30,
-    "routing": {
-      "autoSend": "rules",
-      "undoWindowSec": null,
-      "sites": {},
-      "apps": {},
-      "servers": {},
-      "aliases": {},
-      "refusedRules": [],
-      "delivery": "steer",
-      "smartRouting": false,
-      "jevRouting": false,
-      "jev": null,
-      "jevApiKey": null,
-      "agentHost": null,
-      "agentOpencode": null,
-      "sendCaptures": true
+    "max_resolution": "original",
+    "quality": "high",
+    "record_hotkey": {
+      "keys": [
+        {
+          "modifier": "shift",
+          "side": "any"
+        },
+        {
+          "modifier": "command",
+          "side": "any"
+        },
+        {
+          "code": 23,
+          "label": "5"
+        }
+      ]
     },
-    "show_overlays_in_recordings": false,
-    "capsule_flow": "list"
+    "record_kind": "area",
+    "record_microphone": "default",
+    "record_system_audio": false,
+    "scale_to_1x": true
   },
-  "experimental": {
-    "hex_microphone": false,
-    "hex_microphone_mode": "muffled",
-    "hex_microphone_comfort_noise": true,
-    "hex_microphone_strength": 1.0
-  },
-  "labs": {
-    "live_text": false,
-    "live_chapters": false,
-    "playground": false,
-    "vocabulary_biasing": false,
-    "mouse_shortcuts": false,
-    "unload_idle": false,
-    "unload_idle_minutes": 15,
-    "restore_shortcut_default": false,
-    "keep_on_clipboard": false,
-    "copy_only": false,
-    "spoken_formatting": false,
-    "filler_words": false,
-    "subtitle_export": false,
-    "second_dictation_shortcut": false,
-    "smart_spacing": false,
-    "spoken_symbols": false,
-    "picker_sort_filter": false,
-    "sided_modifier_chords": false,
-    "tap_or_hold": false,
-    "benchmark_details": false,
-    "parakeet_ultra": false,
-    "standalone_special_keys": false,
-    "history_stats": false,
-    "recent_dictations": false,
-    "skip_pauses": false,
-    "stop_when_call_ends": false,
-    "output_fixes": false
-  },
-  "enable_on_launch": true,
-  "paste_with_shift": false,
-  "gnome_keyboard_shortcuts": false,
+  "second_dictation_hotkey": null,
   "share_dictation_shortcut": false,
+  "shortcut_mode": "hold",
+  "show_dock_icon": false,
+  "sound_effect_volume": 0.5,
+  "sound_effects": true,
+  "sound_theme": "classic",
+  "terminal_paste_hotkey": null,
+  "transcription": {
+    "language": "ja",
+    "model": "whisper_large_v3_turbo"
+  },
+  "transcription_device": "auto",
+  "transcription_recents": [
+    {
+      "language": "en",
+      "model": "parakeet_unified_en"
+    },
+    {
+      "language": "ja",
+      "model": "whisper_large_v3_turbo"
+    }
+  ],
+  "typed_text_hotkey": null,
+  "typing_wpm": 40,
   "ui_language": "ja",
-  "indicator_position": "bottom",
   "updates": {
     "channel": null
   },
   "vocabulary": [
     {
-      "term": "MiiTel",
       "sounds_like": [
         "Militel",
         "ミーテル",
@@ -616,258 +768,258 @@
         "Meetel",
         "Mytel",
         "ミィテル"
-      ]
+      ],
+      "term": "MiiTel"
     },
     {
-      "term": "OpenCode",
       "sounds_like": [
         "オープンコード",
         "Open Code"
-      ]
+      ],
+      "term": "OpenCode"
     },
     {
-      "term": "Claude Code",
       "sounds_like": [
         "クロードコード",
         "クロード コード",
         "CodeCode",
         "GroadCode",
         "MiiTel Code"
-      ]
+      ],
+      "term": "Claude Code"
     },
     {
-      "term": "Codex",
       "sounds_like": [
         "コーデックス"
-      ]
+      ],
+      "term": "Codex"
     },
     {
-      "term": "MiiTel Phone",
       "sounds_like": [
         "ミーテルフォン",
         "ミーテルホン",
         "Militel Phone",
         "MiiTelフォン"
-      ]
+      ],
+      "term": "MiiTel Phone"
     },
     {
-      "term": "MiiTel Analytics",
       "sounds_like": [
         "ミーテルアナリティクス",
         "Militel Analytics"
-      ]
+      ],
+      "term": "MiiTel Analytics"
     },
     {
-      "term": "MiiTel Admin",
       "sounds_like": [
         "ミーテルアドミン",
         "Militel Admin"
-      ]
+      ],
+      "term": "MiiTel Admin"
     },
     {
-      "term": "MiiTel Call Center",
       "sounds_like": [
         "ミーテルコールセンター",
         "Militel Call Center"
-      ]
+      ],
+      "term": "MiiTel Call Center"
     },
     {
-      "term": "MiiTel Desktop",
       "sounds_like": [
         "ミーテルデスクトップ"
-      ]
+      ],
+      "term": "MiiTel Desktop"
     },
     {
-      "term": "RevComm",
       "sounds_like": [
         "レブコム",
         "レヴコム",
         "Revcom",
         "Rev Comm"
-      ]
+      ],
+      "term": "RevComm"
     },
     {
-      "term": "Softphone",
       "sounds_like": [
         "ソフトフォン",
         "ソフトホン",
         "Soft Phone",
         "ソフトボーン"
-      ]
+      ],
+      "term": "Softphone"
     },
     {
-      "term": "PBX",
       "sounds_like": [
         "ピービーエックス",
         "PVX"
-      ]
+      ],
+      "term": "PBX"
     },
     {
-      "term": "SIP",
       "sounds_like": [
         "シップ"
-      ]
+      ],
+      "term": "SIP"
     },
     {
-      "term": "WebRTC",
       "sounds_like": [
         "ウェブアールティーシー",
         "Web RTC"
-      ]
+      ],
+      "term": "WebRTC"
     },
     {
-      "term": "Asterisk",
       "sounds_like": [
         "アスタリスク"
-      ]
+      ],
+      "term": "Asterisk"
     },
     {
-      "term": "Salesforce",
       "sounds_like": [
         "セールスフォース",
         "Sales Force"
-      ]
+      ],
+      "term": "Salesforce"
     },
     {
-      "term": "HubSpot",
       "sounds_like": [
         "ハブスポット",
         "Hub Spot"
-      ]
+      ],
+      "term": "HubSpot"
     },
     {
-      "term": "Open CTI",
       "sounds_like": [
         "オープンCTI",
         "オープンシーティーアイ",
         "OpenCTI"
-      ]
+      ],
+      "term": "Open CTI"
     },
     {
-      "term": "Lightning",
       "sounds_like": [
         "ライトニング"
-      ]
+      ],
+      "term": "Lightning"
     },
     {
-      "term": "Electron",
       "sounds_like": [
         "エレクトロン"
-      ]
+      ],
+      "term": "Electron"
     },
     {
-      "term": "Chrome 拡張",
       "sounds_like": [
         "クローム拡張",
         "クロム拡張",
         "Chrome拡張"
-      ]
+      ],
+      "term": "Chrome 拡張"
     },
     {
-      "term": "Chrome",
       "sounds_like": [
         "クローム",
         "クロム"
-      ]
+      ],
+      "term": "Chrome"
     },
     {
-      "term": "Realtime Talk Assist",
       "sounds_like": [
         "リアルタイムトークアシスト"
-      ]
+      ],
+      "term": "Realtime Talk Assist"
     },
     {
-      "term": "isviz",
       "sounds_like": [
         "イズビズ",
         "イスビズ"
-      ]
+      ],
+      "term": "isviz"
     },
     {
-      "term": "Copilot",
       "sounds_like": [
         "コパイロット",
         "コーパイロット",
         "Co-pilot"
-      ]
+      ],
+      "term": "Copilot"
     },
     {
-      "term": "EMBus",
       "sounds_like": [
         "イーエムバス",
         "EM Bus"
-      ]
+      ],
+      "term": "EMBus"
     },
     {
-      "term": "GitHub",
       "sounds_like": [
         "ギットハブ",
         "Git Hub",
         "BitHub"
-      ]
+      ],
+      "term": "GitHub"
     },
     {
-      "term": "Slack",
       "sounds_like": [
         "スラック",
         "スラッグ"
-      ]
+      ],
+      "term": "Slack"
     },
     {
-      "term": "Notion",
       "sounds_like": [
         "ノーション",
         "Lotion",
         "ノション",
         "脳症",
         "Motion"
-      ]
+      ],
+      "term": "Notion"
     },
     {
-      "term": "Datadog",
       "sounds_like": [
         "データドッグ",
         "Data Dog",
         "データドック",
         "レートドッグ",
         "Datadoc"
-      ]
+      ],
+      "term": "Datadog"
     },
     {
-      "term": "Sentry",
       "sounds_like": [
         "セントリー",
         "セントリ"
-      ]
+      ],
+      "term": "Sentry"
     },
     {
-      "term": "Devin",
       "sounds_like": [
         "デビン",
         "デヴィン",
         "デビュー",
         "Devian",
         "デビリ"
-      ]
+      ],
+      "term": "Devin"
     },
     {
-      "term": "DeepWiki",
       "sounds_like": [
         "ディープウィキ",
         "Deep Wiki"
-      ]
+      ],
+      "term": "DeepWiki"
     },
     {
-      "term": "Playwright",
       "sounds_like": [
         "プレイライト",
         "プレーライト",
         "Play Write",
         "Playwrite"
-      ]
+      ],
+      "term": "Playwright"
     },
     {
-      "term": "Vitest",
       "sounds_like": [
         "ヴィーテスト",
         "ビーテスト",
@@ -875,720 +1027,720 @@
         "ヴィテスト",
         "V-test",
         "Vtest"
-      ]
+      ],
+      "term": "Vitest"
     },
     {
-      "term": "pnpm",
       "sounds_like": [
         "ピーエヌピーエム"
-      ]
+      ],
+      "term": "pnpm"
     },
     {
-      "term": "oxlint",
       "sounds_like": [
         "オックスリント",
         "オクスリント",
         "ox lint",
         "オイクスリン",
         "oxline"
-      ]
+      ],
+      "term": "oxlint"
     },
     {
-      "term": "TypeScript",
       "sounds_like": [
         "タイプスクリプト",
         "Type Script"
-      ]
+      ],
+      "term": "TypeScript"
     },
     {
-      "term": "JavaScript",
       "sounds_like": [
         "ジャバスクリプト",
         "ジャヴァスクリプト"
-      ]
+      ],
+      "term": "JavaScript"
     },
     {
-      "term": "React",
       "sounds_like": [
         "リアクト"
-      ]
+      ],
+      "term": "React"
     },
     {
-      "term": "Storybook",
       "sounds_like": [
         "ストーリーブック",
         "Story Book"
-      ]
+      ],
+      "term": "Storybook"
     },
     {
-      "term": "Figma",
       "sounds_like": [
         "フィグマ"
-      ]
+      ],
+      "term": "Figma"
     },
     {
-      "term": "Qase",
       "sounds_like": [
         "Kase",
         "Qaase",
         "ケース"
-      ]
+      ],
+      "term": "Qase"
     },
     {
-      "term": "Dependabot",
       "sounds_like": [
         "ディペンダボット",
         "デペンダボット",
         "Dependa bot"
-      ]
+      ],
+      "term": "Dependabot"
     },
     {
-      "term": "Renovate",
       "sounds_like": [
         "リノベート"
-      ]
+      ],
+      "term": "Renovate"
     },
     {
-      "term": "SonarQube",
       "sounds_like": [
         "ソナーキューブ",
         "ソナキューブ",
         "Sonar Cube",
         "ソナアキューブ",
         "SonaCube"
-      ]
+      ],
+      "term": "SonarQube"
     },
     {
-      "term": "Cursor",
       "sounds_like": [
         "カーソル"
-      ]
+      ],
+      "term": "Cursor"
     },
     {
-      "term": "Claude",
       "sounds_like": [
         "クロード"
-      ]
+      ],
+      "term": "Claude"
     },
     {
-      "term": "Anthropic",
       "sounds_like": [
         "アンソロピック",
         "アントロピック"
-      ]
+      ],
+      "term": "Anthropic"
     },
     {
-      "term": "OpenAI",
       "sounds_like": [
         "オープンエーアイ",
         "オープンAI",
         "Open AI"
-      ]
+      ],
+      "term": "OpenAI"
     },
     {
-      "term": "Orca",
       "sounds_like": [
         "オルカ"
-      ]
+      ],
+      "term": "Orca"
     },
     {
-      "term": "mise",
       "sounds_like": [
         "ミーズ"
-      ]
+      ],
+      "term": "mise"
     },
     {
-      "term": "Homebrew",
       "sounds_like": [
         "ホームブリュー",
         "ホームブルー",
         "Home Brew"
-      ]
+      ],
+      "term": "Homebrew"
     },
     {
-      "term": "Terraform",
       "sounds_like": [
         "テラフォーム"
-      ]
+      ],
+      "term": "Terraform"
     },
     {
-      "term": "Homer",
       "sounds_like": [
         "ホーマー",
         "ホームアー"
-      ]
+      ],
+      "term": "Homer"
     },
     {
-      "term": "Zscaler",
       "sounds_like": [
         "ジースケーラー",
         "ゼットスケーラー",
         "Z Scaler"
-      ]
+      ],
+      "term": "Zscaler"
     },
     {
-      "term": "Autify",
       "sounds_like": [
         "オーティファイ",
         "オートファイ"
-      ]
+      ],
+      "term": "Autify"
     },
     {
-      "term": "Shokz",
       "sounds_like": [
         "ショックス"
-      ]
+      ],
+      "term": "Shokz"
     },
     {
-      "term": "Jotai",
       "sounds_like": [
         "ジョータイ"
-      ]
+      ],
+      "term": "Jotai"
     },
     {
-      "term": "TanStack",
       "sounds_like": [
         "タンスタック",
         "Tan Stack"
-      ]
+      ],
+      "term": "TanStack"
     },
     {
-      "term": "MSW",
       "sounds_like": [
         "エムエスダブリュー"
-      ]
+      ],
+      "term": "MSW"
     },
     {
-      "term": "sip.js",
       "sounds_like": [
         "シップジェイエス",
         "SIP JS",
         "sipjs"
-      ]
+      ],
+      "term": "sip.js"
     },
     {
-      "term": "Zapier",
       "sounds_like": [
         "ザピアー",
         "ザピエ",
         "ザピア"
-      ]
+      ],
+      "term": "Zapier"
     },
     {
-      "term": "Bedrock",
       "sounds_like": [
         "ベッドロック"
-      ]
+      ],
+      "term": "Bedrock"
     },
     {
-      "term": "OpenFeature",
       "sounds_like": [
         "オープンフィーチャー",
         "Open Feature"
-      ]
+      ],
+      "term": "OpenFeature"
     },
     {
-      "term": "GraphQL",
       "sounds_like": [
         "グラフキューエル",
         "Graph QL"
-      ]
+      ],
+      "term": "GraphQL"
     },
     {
-      "term": "WebSocket",
       "sounds_like": [
         "ウェブソケット",
         "Web Socket"
-      ]
+      ],
+      "term": "WebSocket"
     },
     {
-      "term": "BigQuery",
       "sounds_like": [
         "ビッグクエリ",
         "Big Query"
-      ]
+      ],
+      "term": "BigQuery"
     },
     {
-      "term": "Hex",
       "sounds_like": [
         "ヘックス"
-      ]
+      ],
+      "term": "Hex"
     },
     {
-      "term": "Whisper",
       "sounds_like": [
         "ウィスパー"
-      ]
+      ],
+      "term": "Whisper"
     },
     {
-      "term": "Parakeet",
       "sounds_like": [
         "パラキート"
-      ]
+      ],
+      "term": "Parakeet"
     },
     {
-      "term": "Gemini",
       "sounds_like": [
         "ジェミニ"
-      ]
+      ],
+      "term": "Gemini"
     },
     {
-      "term": "Docker",
       "sounds_like": [
         "ドッカー"
-      ]
+      ],
+      "term": "Docker"
     },
     {
-      "term": "AWS",
       "sounds_like": [
         "エーダブリューエス",
         "エーダブルエス"
-      ]
+      ],
+      "term": "AWS"
     },
     {
-      "term": "Zendesk",
       "sounds_like": [
         "ゼンデスク"
-      ]
+      ],
+      "term": "Zendesk"
     },
     {
-      "term": "Semantic UI",
       "sounds_like": [
         "セマンティックUI",
         "セマンティックユーアイ"
-      ]
+      ],
+      "term": "Semantic UI"
     },
     {
-      "term": "textlint",
       "sounds_like": [
         "テキストリント"
-      ]
+      ],
+      "term": "textlint"
     },
     {
-      "term": "commitlint",
       "sounds_like": [
         "コミットリント"
-      ]
+      ],
+      "term": "commitlint"
     },
     {
-      "term": "Lefthook",
       "sounds_like": [
         "レフトフック"
-      ]
+      ],
+      "term": "Lefthook"
     },
     {
-      "term": "Conventional Commits",
       "sounds_like": [
         "コンベンショナルコミット",
         "コンベンショナルコミッツ"
-      ]
+      ],
+      "term": "Conventional Commits"
     },
     {
-      "term": "Picture-in-Picture",
       "sounds_like": [
         "ピクチャーインピクチャー",
         "ピクチャインピクチャ"
-      ]
+      ],
+      "term": "Picture-in-Picture"
     },
     {
-      "term": "PiP",
       "sounds_like": [
         "ピップ"
-      ]
+      ],
+      "term": "PiP"
     },
     {
-      "term": "Snackbar",
       "sounds_like": [
         "スナックバー"
-      ]
+      ],
+      "term": "Snackbar"
     },
     {
-      "term": "RecPod",
       "sounds_like": [
         "レックポッド",
         "Rec Pod"
-      ]
+      ],
+      "term": "RecPod"
     },
     {
-      "term": "Nitro",
       "sounds_like": [
         "ニトロ"
-      ]
+      ],
+      "term": "Nitro"
     },
     {
-      "term": "Omni-Channel",
       "sounds_like": [
         "オムニチャネル",
         "オムニチャンネル"
-      ]
+      ],
+      "term": "Omni-Channel"
     },
     {
-      "term": "OAuth",
       "sounds_like": [
         "オーオース",
         "オーアウス",
         "OOS"
-      ]
+      ],
+      "term": "OAuth"
     },
     {
-      "term": "macOS",
       "sounds_like": [
         "マックオーエス",
         "マックOS",
         "Mac OS"
-      ]
+      ],
+      "term": "macOS"
     },
     {
-      "term": "Windows",
       "sounds_like": [
         "ウィンドウズ"
-      ]
+      ],
+      "term": "Windows"
     },
     {
-      "term": "Safari",
       "sounds_like": [
         "サファリ",
         "Safire"
-      ]
+      ],
+      "term": "Safari"
     },
     {
-      "term": "Firefox",
       "sounds_like": [
         "ファイアフォックス",
         "ファイヤーフォックス"
-      ]
+      ],
+      "term": "Firefox"
     },
     {
-      "term": "Chromium",
       "sounds_like": [
         "クロミウム"
-      ]
+      ],
+      "term": "Chromium"
     },
     {
-      "term": "JSON",
       "sounds_like": [
         "ジェイソン"
-      ]
+      ],
+      "term": "JSON"
     },
     {
-      "term": "YAML",
       "sounds_like": [
         "ヤムル",
         "ヤメル"
-      ]
+      ],
+      "term": "YAML"
     },
     {
-      "term": "Markdown",
       "sounds_like": [
         "マークダウン"
-      ]
+      ],
+      "term": "Markdown"
     },
     {
-      "term": "npm",
       "sounds_like": [
         "エヌピーエム"
-      ]
+      ],
+      "term": "npm"
     },
     {
-      "term": "Git",
       "sounds_like": [
         "ギット"
-      ]
+      ],
+      "term": "Git"
     },
     {
-      "term": "worktree",
       "sounds_like": [
         "ワークツリー",
         "work tree"
-      ]
+      ],
+      "term": "worktree"
     },
     {
-      "term": "rebase",
       "sounds_like": [
         "リベース"
-      ]
+      ],
+      "term": "rebase"
     },
     {
-      "term": "squash",
       "sounds_like": [
         "スカッシュ"
-      ]
+      ],
+      "term": "squash"
     },
     {
-      "term": "cherry-pick",
       "sounds_like": [
         "チェリーピック"
-      ]
+      ],
+      "term": "cherry-pick"
     },
     {
-      "term": "stacked PR",
       "sounds_like": [
         "スタックPR",
         "スタックドPR",
         "スタックピーアール"
-      ]
+      ],
+      "term": "stacked PR"
     },
     {
-      "term": "Release Drafter",
       "sounds_like": [
         "リリースドラフター"
-      ]
+      ],
+      "term": "Release Drafter"
     },
     {
-      "term": "CSS Modules",
       "sounds_like": [
         "シーエスエスモジュール",
         "CSSモジュール"
-      ]
+      ],
+      "term": "CSS Modules"
     },
     {
-      "term": "Atomic Design",
       "sounds_like": [
         "アトミックデザイン"
-      ]
+      ],
+      "term": "Atomic Design"
     },
     {
-      "term": "PR",
       "sounds_like": [
         "ピーアール"
-      ]
+      ],
+      "term": "PR"
     },
     {
-      "term": "QA",
       "sounds_like": [
         "キューエー"
-      ]
+      ],
+      "term": "QA"
     },
     {
-      "term": "CI",
       "sounds_like": [
         "シーアイ"
-      ]
+      ],
+      "term": "CI"
     },
     {
-      "term": "E2E",
       "sounds_like": [
         "イーツーイー",
         "E to E",
         "EtoE"
-      ]
+      ],
+      "term": "E2E"
     },
     {
-      "term": "ACW",
       "sounds_like": [
         "エーシーダブリュー",
         "エーシーダブル"
-      ]
+      ],
+      "term": "ACW"
     },
     {
-      "term": "API",
       "sounds_like": [
         "エーピーアイ"
-      ]
+      ],
+      "term": "API"
     },
     {
-      "term": "UI",
       "sounds_like": [
         "ユーアイ"
-      ]
+      ],
+      "term": "UI"
     },
     {
-      "term": "MCP",
       "sounds_like": [
         "エムシーピー"
-      ]
+      ],
+      "term": "MCP"
     },
     {
-      "term": "LLM",
       "sounds_like": [
         "エルエルエム"
-      ]
+      ],
+      "term": "LLM"
     },
     {
-      "term": "RTA",
       "sounds_like": [
         "アールティーエー"
-      ]
+      ],
+      "term": "RTA"
     },
     {
-      "term": "TECM",
       "sounds_like": [
         "テックエム",
         "テクム",
         "テッケム"
-      ]
+      ],
+      "term": "TECM"
     },
     {
-      "term": "PDQ",
       "sounds_like": [
         "ピーディーキュー"
-      ]
+      ],
+      "term": "PDQ"
     },
     {
-      "term": "C2C",
       "sounds_like": [
         "シーツーシー"
-      ]
+      ],
+      "term": "C2C"
     },
     {
-      "term": "CTI",
       "sounds_like": [
         "シーティーアイ"
-      ]
+      ],
+      "term": "CTI"
     },
     {
-      "term": "SFDC",
       "sounds_like": [
         "エスエフディーシー"
-      ]
+      ],
+      "term": "SFDC"
     },
     {
-      "term": "DTMF",
       "sounds_like": [
         "ディーティーエムエフ"
-      ]
+      ],
+      "term": "DTMF"
     },
     {
-      "term": "IVR",
       "sounds_like": [
         "アイブイアール"
-      ]
+      ],
+      "term": "IVR"
     },
     {
-      "term": "ACD",
       "sounds_like": [
         "エーシーディー"
-      ]
+      ],
+      "term": "ACD"
     },
     {
-      "term": "HID",
       "sounds_like": [
         "エイチアイディー"
-      ]
+      ],
+      "term": "HID"
     },
     {
-      "term": "SSE",
       "sounds_like": [
         "エスエスイー"
-      ]
+      ],
+      "term": "SSE"
     },
     {
-      "term": "RUM",
       "sounds_like": [
         "ラム"
-      ]
+      ],
+      "term": "RUM"
     },
     {
-      "term": "OTEL",
       "sounds_like": [
         "オーテル",
         "オテル"
-      ]
+      ],
+      "term": "OTEL"
     },
     {
-      "term": "v3",
       "sounds_like": [
         "ブイスリー"
-      ]
+      ],
+      "term": "v3"
     },
     {
-      "term": "v2",
       "sounds_like": [
         "ブイツー"
-      ]
+      ],
+      "term": "v2"
     },
     {
-      "term": "i18n",
       "sounds_like": [
         "アイエイティーンエヌ",
         "アイイチハチエヌ"
-      ]
+      ],
+      "term": "i18n"
     },
     {
-      "term": "Fable",
       "sounds_like": [
         "フェイブル",
         "フェーブル"
-      ]
+      ],
+      "term": "Fable"
     },
     {
-      "term": "Opus",
       "sounds_like": [
         "オーパス"
-      ]
+      ],
+      "term": "Opus"
     },
     {
-      "term": "Sonnet",
       "sounds_like": [
         "ソネット"
-      ]
+      ],
+      "term": "Sonnet"
     },
     {
-      "term": "Haiku",
       "sounds_like": [
         "ハイク"
-      ]
+      ],
+      "term": "Haiku"
     },
     {
-      "term": "Apollo",
       "sounds_like": [
         "アポロ"
-      ]
+      ],
+      "term": "Apollo"
     },
     {
-      "term": "WXT",
       "sounds_like": [
         "ダブリューエックスティー"
-      ]
+      ],
+      "term": "WXT"
     },
     {
-      "term": "Nix",
       "sounds_like": [
         "ニックス"
-      ]
+      ],
+      "term": "Nix"
     },
     {
-      "term": "Jest",
       "sounds_like": [
         "ジェスト"
-      ]
+      ],
+      "term": "Jest"
     },
     {
-      "term": "Vite",
       "sounds_like": [
         "ヴィート"
-      ]
+      ],
+      "term": "Vite"
     },
     {
-      "term": "Prettier",
       "sounds_like": [
         "プリティア"
-      ]
+      ],
+      "term": "Prettier"
     },
     {
-      "term": "ESLint",
       "sounds_like": [
         "イーエスリント",
         "ES Lint"
-      ]
+      ],
+      "term": "ESLint"
     },
     {
-      "term": "Claude in Chrome",
       "sounds_like": [
         "クロードインクローム",
         "Cloud in Chrome",
         "Code in Chrome"
-      ]
+      ],
+      "term": "Claude in Chrome"
     },
     {
-      "term": "pinact",
       "sounds_like": [
         "ピナクト",
         "pin act"
-      ]
+      ],
+      "term": "pinact"
     },
     {
-      "term": "SonarJS",
       "sounds_like": [
         "ソナージェイエス",
         "ソナーJS",
@@ -1596,361 +1748,354 @@
         "sonar js",
         "SonaJS",
         "Sona.js"
-      ]
+      ],
+      "term": "SonarJS"
     },
     {
-      "term": "Handy",
       "sounds_like": [
         "ハンディ"
-      ]
+      ],
+      "term": "Handy"
     },
     {
-      "term": "Aqua Voice",
       "sounds_like": [
         "アクアボイス",
         "aqau voice",
         "aquavoice"
-      ]
+      ],
+      "term": "Aqua Voice"
     },
     {
-      "term": "ZenHub",
       "sounds_like": [
         "ゼンハブ",
         "Zen Hub"
-      ]
+      ],
+      "term": "ZenHub"
     },
     {
-      "term": "nixd",
       "sounds_like": [
         "ニクスディー",
         "nix d"
-      ]
+      ],
+      "term": "nixd"
     },
     {
-      "term": "Zed",
       "sounds_like": [
         "ゼッド"
-      ]
+      ],
+      "term": "Zed"
     },
     {
-      "term": "gcloud",
       "sounds_like": [
         "ジークラウド",
         "g cloud"
-      ]
+      ],
+      "term": "gcloud"
     },
     {
-      "term": "Squid",
       "sounds_like": [
         "スクイッド"
-      ]
+      ],
+      "term": "Squid"
     },
     {
-      "term": "ChatGPT",
       "sounds_like": [
         "チャットGPT",
         "チャットジーピーティー",
         "chat gpt"
-      ]
+      ],
+      "term": "ChatGPT"
     },
     {
-      "term": "AppCleaner",
       "sounds_like": [
         "アップクリーナー",
         "app cleaner"
-      ]
+      ],
+      "term": "AppCleaner"
     },
     {
-      "term": "Computer Use",
       "sounds_like": [
         "コンピューターユース",
         "computeruse"
-      ]
+      ],
+      "term": "Computer Use"
     },
     {
-      "term": "dotfiles",
       "sounds_like": [
         "ドットファイルズ",
         "ドットファイル",
         "dot files",
         ".files"
-      ]
+      ],
+      "term": "dotfiles"
     },
     {
-      "term": "dependabot-triage",
       "sounds_like": [
         "ディペンダボットトリアージ",
         "dependabot triage"
-      ]
+      ],
+      "term": "dependabot-triage"
     },
     {
-      "term": "RCN",
       "sounds_like": [
         "アールシーエヌ"
-      ]
+      ],
+      "term": "RCN"
     },
     {
-      "term": "KPT",
       "sounds_like": [
         "ケーピーティー"
-      ]
+      ],
+      "term": "KPT"
     },
     {
-      "term": "lcov",
       "sounds_like": [
         "エルコブ",
         "l cov"
-      ]
+      ],
+      "term": "lcov"
     },
     {
-      "term": "Session Manager",
       "sounds_like": [
         "セッションマネージャー"
-      ]
+      ],
+      "term": "Session Manager"
     },
     {
-      "term": "cron",
       "sounds_like": [
         "クールオン",
         "空論"
-      ]
+      ],
+      "term": "cron"
     },
     {
-      "term": "Predictive Call",
       "sounds_like": [
         "プレディクティブコール"
-      ]
+      ],
+      "term": "Predictive Call"
     },
     {
-      "term": "npx",
       "sounds_like": [
         "エヌピーエックス"
-      ]
+      ],
+      "term": "npx"
     },
     {
-      "term": "curl",
       "sounds_like": [
         "カール"
-      ]
+      ],
+      "term": "curl"
     },
     {
-      "term": "Redash",
       "sounds_like": [
         "リダッシュ"
-      ]
+      ],
+      "term": "Redash"
     },
     {
-      "term": "Rex",
       "sounds_like": [
         "レックス"
-      ]
+      ],
+      "term": "Rex"
     },
     {
-      "term": "Ghostty",
       "sounds_like": [
         "ゴースティ",
         "ゴーストティ"
-      ]
+      ],
+      "term": "Ghostty"
     },
     {
-      "term": "CloudFront",
       "sounds_like": [
         "クラウドフロント",
         "Cloud Front"
-      ]
+      ],
+      "term": "CloudFront"
     },
     {
-      "term": "DevTools",
       "sounds_like": [
         "デブツール",
         "Dev Tools"
-      ]
+      ],
+      "term": "DevTools"
     },
     {
-      "term": "Playwright CLI",
       "sounds_like": [
         "Playwright.cli",
         "プレイライトCLI",
         "PlaywrightCLI"
-      ]
+      ],
+      "term": "Playwright CLI"
     },
     {
-      "term": "CLI",
       "sounds_like": [
         "シーエルアイ"
-      ]
+      ],
+      "term": "CLI"
     },
     {
-      "term": "recording-pr-qa",
       "sounds_like": [
         "レコーディングPRQA",
         "RecordingPR QA",
         "recording PR QA",
         "レコーディングQPRQA",
         "Recording.prqa"
-      ]
+      ],
+      "term": "recording-pr-qa"
     },
     {
-      "term": "codex-plugins",
       "sounds_like": [
         "コーデックスプラグインズ",
         "codex plugins"
-      ]
+      ],
+      "term": "codex-plugins"
     },
     {
-      "term": "Microsoft",
       "sounds_like": [
         "マイクロソフト"
-      ]
+      ],
+      "term": "Microsoft"
     },
     {
-      "term": "Microsoft Authenticator",
       "sounds_like": [
         "マイクロソフトオーセンティケーター",
         "Microsoft オーセンティケーター"
-      ]
+      ],
+      "term": "Microsoft Authenticator"
     },
     {
-      "term": "Softphone Tasks",
       "sounds_like": [
         "ソフトフォンタスク",
         "ソフトフォンタスクス"
-      ]
+      ],
+      "term": "Softphone Tasks"
     },
     {
-      "term": "Click to Call",
       "sounds_like": [
         "クリックトゥコール",
         "クリックツーコール",
         "クリックとコール"
-      ]
+      ],
+      "term": "Click to Call"
     },
     {
-      "term": "Google",
       "sounds_like": [
         "グーグル"
-      ]
+      ],
+      "term": "Google"
     },
     {
-      "term": "TOTP",
       "sounds_like": [
         "ティーオーティーピー"
-      ]
+      ],
+      "term": "TOTP"
     },
     {
-      "term": "Findy Team+",
       "sounds_like": [
         "Finding Team Plus",
         "Finding Gen Plus",
         "FindHitInPlus",
         "ファインディチームプラス"
-      ]
+      ],
+      "term": "Findy Team+"
     },
     {
-      "term": "Keeper",
       "sounds_like": [
         "キーパー"
-      ]
+      ],
+      "term": "Keeper"
     },
     {
-      "term": "Keeper Commander",
       "sounds_like": [
         "キーパーコマンダー",
         "keeper-commander"
-      ]
+      ],
+      "term": "Keeper Commander"
     },
     {
-      "term": "KSM",
       "sounds_like": [
         "ケーエスエム"
-      ]
+      ],
+      "term": "KSM"
     },
     {
-      "term": "ADR",
       "sounds_like": [
         "エーディーアール"
-      ]
+      ],
+      "term": "ADR"
     },
     {
-      "term": "agenix",
       "sounds_like": [
         "エージェニックス",
         "エイジニックス"
-      ]
+      ],
+      "term": "agenix"
     },
     {
-      "term": "agent-browser",
       "sounds_like": [
         "エージェントブラウザー",
         "エージェントブラウザ",
         "agent browser"
-      ]
+      ],
+      "term": "agent-browser"
     },
     {
-      "term": "Vercel",
       "sounds_like": [
         "バーセル",
         "ヴァーセル"
-      ]
+      ],
+      "term": "Vercel"
     },
     {
-      "term": "publishing-pr",
       "sounds_like": [
         "パブリッシュPR",
         "パブリッシングPR",
         "publishing PR"
-      ]
+      ],
+      "term": "publishing-pr"
     },
     {
-      "term": "recording-qase-qa",
       "sounds_like": [
         "レコーディングケースQA",
         "recording qase qa"
-      ]
+      ],
+      "term": "recording-qase-qa"
     },
     {
-      "term": "GitHub Actions",
       "sounds_like": [
         "ギットハブアクションズ",
         "NitHubActions",
         "GitHubActions"
-      ]
+      ],
+      "term": "GitHub Actions"
     },
     {
-      "term": "CleanShot X",
       "sounds_like": [
         "クリーンショットX",
         "CleanShotX",
         "クリーンショット"
-      ]
+      ],
+      "term": "CleanShot X"
     },
     {
-      "term": "Chrome Extension",
       "sounds_like": [
         "クロームエクステンション",
         "ChromeXtension"
-      ]
+      ],
+      "term": "Chrome Extension"
     },
     {
-      "term": "PII",
       "sounds_like": [
         "ピーアイアイ"
-      ]
+      ],
+      "term": "PII"
     },
     {
-      "term": "JS",
       "sounds_like": [
         "ジェイエス"
-      ]
+      ],
+      "term": "JS"
     }
   ],
-  "vocabulary_boost": "normal",
-  "migrations": [
-    "streaming-english-model",
-    "annotate-on-by-default",
-    "anomaly-hex-identity",
-    "meeting-retention-default",
-    "scrawl-capture-settings",
-    "scrawl-routing-settings"
-  ]
+  "vocabulary_boost": "normal"
 }
