@@ -316,12 +316,20 @@
   "outputStyle": "Concise",
   "language": "japanese",
   "effortLevel": "xhigh",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "xhigh"
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "high"
+    }
+  },
   "promptSuggestionEnabled": false,
   "emojiCompletionEnabled": false,
   "tui": "fullscreen",
   "autoMemoryEnabled": false,
-  "theme": "dark",
+  "theme": "custom:orca",
+  "switchModelsOnFlag": true,
   "agentPushNotifEnabled": true,
-  "voiceEnabled": true,
-  "switchModelsOnFlag": true
+  "voiceEnabled": true
 }
