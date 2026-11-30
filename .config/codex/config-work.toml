@@ -213,3 +213,6 @@ trust_level = "trusted"
 
 [projects."/Users/keisuke.hayashi/orca/workspaces/miitel-softphone/main-tecm-5914-feat-alert-enable-unsupportedbrow-2"]
 trust_level = "trusted"
+
+[projects."/Users/keisuke.hayashi/orca/workspaces/miitel-softphone/main-tecm-6338-fix-apply-mute-to-mic-track-added"]
+trust_level = "trusted"
