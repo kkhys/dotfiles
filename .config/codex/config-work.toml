@@ -31,8 +31,8 @@ file_opener = "none"
 # Codex adds its own trailer only when a ChatGPT workspace policy asks for it;
 # without one (personal account) nothing is added.
 developer_instructions = "End every commit message with the trailer `Co-authored-by: Codex <noreply@openai.com>`. Keep existing trailers and never duplicate it."
-model = "gpt-6.1-sol"
-model_reasoning_effort = "xhigh"
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
 service_tier = "fast"
 
 [sandbox_workspace_write]
@@ -214,5 +214,14 @@ trust_level = "trusted"
 [projects."/Users/keisuke.hayashi/orca/workspaces/miitel-softphone/main-tecm-5914-feat-alert-enable-unsupportedbrow-2"]
 trust_level = "trusted"
 
-[projects."/Users/keisuke.hayashi/orca/workspaces/miitel-softphone/main-tecm-6338-fix-apply-mute-to-mic-track-added"]
+[projects."/Users/keisuke.hayashi/orca/workspaces/miitel-softphone/main-tecm-5367-feat-v3-add-pre-call-processing-s"]
+trust_level = "trusted"
+
+[projects."/Users/keisuke.hayashi/projects/github.com/revcomm/realtime-talk-assist"]
+trust_level = "trusted"
+
+[projects."/Users/keisuke.hayashi/orca/workspaces/realtime-talk-assist/rockling"]
+trust_level = "trusted"
+
+[projects."/Users/keisuke.hayashi/orca/workspaces/miitel-softphone/main-tecm-5420-feat-v3-show-pending-last-call-st"]
 trust_level = "trusted"
