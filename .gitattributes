@@ -1,0 +1,2 @@
+# Strips Orca's per-worktree trust tables; the filter is defined in home-manager/programs/git.nix
+.config/codex/config*.toml filter=codex-orca-trust
