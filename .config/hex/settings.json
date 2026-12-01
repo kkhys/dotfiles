@@ -500,6 +500,30 @@
         {
           "matched_phrase": "クリックとコール",
           "output": "Click to Call"
+        },
+        {
+          "matched_phrase": "ClaudeSIP",
+          "output": "Claude Ship"
+        },
+        {
+          "matched_phrase": "俺かBots",
+          "output": "Orca Bots"
+        },
+        {
+          "matched_phrase": "クイップボード",
+          "output": "クリップボード"
+        },
+        {
+          "matched_phrase": "マーケットプレス",
+          "output": "マーケットプレイス"
+        },
+        {
+          "matched_phrase": "アプループ",
+          "output": "アプルーブ"
+        },
+        {
+          "matched_phrase": "デグレア",
+          "output": "デグレや"
         }
       ],
       "transformations": []
@@ -2095,6 +2119,51 @@
         "ジェイエス"
       ],
       "term": "JS"
+    },
+    {
+      "sounds_like": [
+        "OrcaBot",
+        "OrcaBots",
+        "Orcaボット",
+        "俺かBots"
+      ],
+      "term": "Orca Bots"
+    },
+    {
+      "sounds_like": [
+        "OrcaCloud",
+        "Orcaクラウド",
+        "オルカクラウド"
+      ],
+      "term": "Orca Cloud"
+    },
+    {
+      "sounds_like": [
+        "ClaudeSIP",
+        "Claude SIP",
+        "クロードシップ"
+      ],
+      "term": "Claude Ship"
+    },
+    {
+      "sounds_like": [
+        "スチュワード"
+      ],
+      "term": "Steward"
+    },
+    {
+      "sounds_like": [
+        "ディーティーエルエヌ"
+      ],
+      "term": "DTLN"
+    },
+    {
+      "sounds_like": [
+        "SOC2",
+        "ソックツー",
+        "ソック2"
+      ],
+      "term": "SOC 2"
     }
   ],
   "vocabulary_boost": "normal"
