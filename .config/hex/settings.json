@@ -524,6 +524,22 @@
         {
           "matched_phrase": "デグレア",
           "output": "デグレや"
+        },
+        {
+          "matched_phrase": "クリックボード",
+          "output": "クリップボード"
+        },
+        {
+          "matched_phrase": "フィーチャーフラグチで",
+          "output": "フィーチャーフラグ付きで"
+        },
+        {
+          "matched_phrase": "オーション",
+          "output": "Notion"
+        },
+        {
+          "matched_phrase": "ソフトフォーム",
+          "output": "Softphone"
         }
       ],
       "transformations": []
@@ -868,7 +884,8 @@
         "ソフトフォン",
         "ソフトホン",
         "Soft Phone",
-        "ソフトボーン"
+        "ソフトボーン",
+        "ソフトフォーム"
       ],
       "term": "Softphone"
     },
@@ -996,7 +1013,8 @@
         "Lotion",
         "ノション",
         "脳症",
-        "Motion"
+        "Motion",
+        "オーション"
       ],
       "term": "Notion"
     },
