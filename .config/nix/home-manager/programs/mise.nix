@@ -28,6 +28,8 @@
 
       settings = {
         idiomatic_version_file_enable_tools = [ "node" ];
+        # Exempt from mise's default 24h minimum_release_age.
+        minimum_release_age_excludes = [ "npm:@openai/codex" ];
       };
     };
   };
