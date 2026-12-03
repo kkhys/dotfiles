@@ -34,6 +34,8 @@ developer_instructions = "End every commit message with the trailer `Co-authored
 model = "gpt-6.2-sol"
 model_reasoning_effort = "xhigh"
 service_tier = "priority"
+# review-done webhook (qa-mac routine): fires on every turn end, filtered inside the script
+notify = ["/Users/keisuke.hayashi/.local/bin/review-done-hook.sh", "codex"]
 
 [sandbox_workspace_write]
 network_access = false

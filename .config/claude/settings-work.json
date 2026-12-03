@@ -130,6 +130,15 @@
             "timeout": 10
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "$HOME/.local/bin/review-done-hook.sh claude",
+            "timeout": 30
+          }
+        ]
       }
     ],
     "StopFailure": [
