@@ -2182,6 +2182,19 @@
         "ソック2"
       ],
       "term": "SOC 2"
+    },
+    {
+      "sounds_like": [
+        "ピーアールディー"
+      ],
+      "term": "PRD"
+    },
+    {
+      "sounds_like": [
+        "ミーテルミーティングサービス",
+        "MiiTel Meeting Service"
+      ],
+      "term": "miitel-meeting-service"
     }
   ],
   "vocabulary_boost": "normal"
