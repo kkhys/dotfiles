@@ -32,8 +32,8 @@ file_opener = "none"
 # without one (personal account) nothing is added.
 developer_instructions = "End every commit message with the trailer `Co-authored-by: Codex <noreply@openai.com>`. Keep existing trailers and never duplicate it."
 model = "gpt-6.2-sol"
-model_reasoning_effort = "xhigh"
-service_tier = "priority"
+model_reasoning_effort = "high"
+service_tier = "fast"
 # review-done webhook (qa-mac routine): fires on every turn end, filtered inside the script
 notify = ["/Users/keisuke.hayashi/.local/bin/review-done-hook.sh", "codex"]
 
