@@ -567,6 +567,10 @@
         {
           "matched_phrase": "Py Coding Agent",
           "output": "pi coding agent"
+        },
+        {
+          "matched_phrase": "DataDocker",
+          "output": "Datadog"
         }
       ],
       "transformations": []
@@ -1089,7 +1093,8 @@
         "Data Dog",
         "データドック",
         "レートドッグ",
-        "Datadoc"
+        "Datadoc",
+        "DataDocker"
       ],
       "term": "Datadog"
     },
