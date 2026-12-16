@@ -13,6 +13,7 @@
       "devin-cli"
       "grok-bot"
       "openvpn-connect"
+      "stablyai/orca/orca"
     ];
   };
 }

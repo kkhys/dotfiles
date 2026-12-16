@@ -18,7 +18,7 @@ Host scoping comes from which host imports the file — no `lib.mkIf` needed. Us
 
 ## Add a Homebrew tap
 
-A package from a third-party tap needs the tap registered first, in three places (see `stablyai/orca` for a worked example):
+A package from a third-party tap needs the tap registered first, in three places (see `anomalyco/tap/hex` for a worked example):
 
 1. `.config/nix/flake.nix` — a `flake = false` input pointing at the `homebrew-<name>` repository
 2. `.config/nix/darwin/homebrew.nix` — the repository-to-input mapping in `nix-homebrew.taps` (`homebrew.taps` is derived from it)
@@ -47,7 +47,7 @@ Edit `.config/nix/home-manager/dotfiles.nix`:
 - A third-party skill: add a `flake = false` input for its repository in `.config/nix/flake.nix` (see `skills-gh-stack`), then map the skill name to the directory holding its `SKILL.md` in `skills` in `.config/nix/home-manager/skills.nix`. It is linked into both `~/.agents/skills` (Codex) and `~/.claude/skills` (Claude Code); like the Homebrew taps, `nix flake update` is what moves it
 - Your own skill or MCP server: add it to the `base` plugin of `kkhys/claude-code-marketplace` (Claude Code) or `kkhys/codex-plugins` (Codex) and bump that plugin's version. Claude Code picks it up through `enabledPlugins` in `.config/claude/settings*.json`, where the `mcp__plugin_base_<server>__*` permission entries also live; Codex refreshes its git marketplaces at launch. Nothing in this repo needs to change
 - Codex settings: `.config/codex/config.toml` (personal) and `config-work.toml` (work) are both the declared config and the file Codex writes to through the `~/.codex/config.toml` link; `dotfiles.nix` picks the file by `hostSpec.isWork`, like the Claude settings. Codex has no include, so a setting meant for both hosts is changed in both files. After changing something in Codex (`/model`, `codex plugin add`, trusting a project), review the diff here and commit or revert it. There is no second layer to fall back to, so do not add one under `/etc/codex`
-- Orca writes a `[projects."…/orca/workspaces/…"]` trust table into the Codex config for every worktree it creates and removes it with the worktree. Codex already trusts a worktree through its main checkout, so the `codex-orca-trust` clean filter (`.gitattributes`, `.config/codex/strip-orca-trust.awk`, defined in `programs/git.nix`) keeps those tables out of commits and diffs. Git still lists the file as modified after Orca writes, because a size change marks it dirty before the filter runs; `git add` on the file clears that
+- Orca (work only) writes a `[projects."…/orca/workspaces/…"]` trust table into the Codex config for every worktree it creates and removes it with the worktree. Codex already trusts a worktree through its main checkout, so the `codex-orca-trust` clean filter (`.gitattributes`, `.config/codex/strip-orca-trust.awk`, defined for the work host in `programs/git.nix`) keeps those tables out of commits and diffs. Git still lists the file as modified after Orca writes, because a size change marks it dirty before the filter runs; `git add` on the file clears that
 
 ## Change the pi coding agent setup
 
