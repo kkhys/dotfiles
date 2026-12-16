@@ -38,6 +38,7 @@
       "Skill(softphone-team:*)",
       "Skill(gh-stack *)",
       "Skill(gh-actions-lock *)",
+      "Skill(gh-pr-artifact *)",
       "Skill(claude-in-chrome *)",
       "Skill(claude-api *)",
       "Skill(artifact-design *)"

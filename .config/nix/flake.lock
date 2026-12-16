@@ -229,6 +229,7 @@
         "nixpkgs": "nixpkgs",
         "pi": "pi",
         "skills-gh-actions-lock": "skills-gh-actions-lock",
+        "skills-gh-pr-artifact": "skills-gh-pr-artifact",
         "skills-gh-stack": "skills-gh-stack"
       }
     },
@@ -245,6 +246,22 @@
       "original": {
         "owner": "github",
         "repo": "gh-actions-lock",
+        "type": "github"
+      }
+    },
+    "skills-gh-pr-artifact": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797006920,
+        "narHash": "sha256-Q82dtd5HJ91DDiJRHvBVLgOONXr10aR15zk7t8WFCX8=",
+        "owner": "github",
+        "repo": "gh-pr-artifact",
+        "rev": "4d2c0cffbbb75bebfdbffcadb982317dca84adf9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "github",
+        "repo": "gh-pr-artifact",
         "type": "github"
       }
     },

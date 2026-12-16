@@ -6,6 +6,7 @@ let
   ghExtensions = [
     "github/gh-stack"
     "github/gh-actions-lock"
+    "github/gh-pr-artifact"
   ];
 in
 {
