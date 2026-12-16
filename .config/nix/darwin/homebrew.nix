@@ -1,4 +1,9 @@
-{ config, inputs, ... }:
+{
+  config,
+  inputs,
+  lib,
+  ...
+}:
 
 {
   imports = [ inputs.nix-homebrew.darwinModules.nix-homebrew ];
@@ -25,8 +30,10 @@
       "homebrew/homebrew-core" = inputs.homebrew-core;
       "homebrew/homebrew-cask" = inputs.homebrew-cask;
       "datadog-labs/homebrew-pack" = inputs.homebrew-datadog;
-      "stablyai/homebrew-orca" = inputs.homebrew-orca;
       "anomalyco/homebrew-tap" = inputs.homebrew-anomalyco;
+    }
+    // lib.optionalAttrs config.hostSpec.isWork {
+      "stablyai/homebrew-orca" = inputs.homebrew-orca;
     };
     mutableTaps = true;
   };
