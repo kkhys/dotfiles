@@ -11,7 +11,6 @@
       "karabiner-elements"
       "logi-options+"
       "jabra-direct"
-      "zed"
       "cleanshot"
     ];
   };

@@ -64,7 +64,6 @@ in
 
         v = "vim";
         g = "git";
-        "z." = "zed .";
         cf = "caffeinate -id";
 
         np = "npm";
