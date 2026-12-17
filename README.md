@@ -6,7 +6,7 @@ Personal macOS (Apple Silicon) environment, fully declarative via Nix Flakes + n
 
 - macOS on Apple Silicon (`aarch64-darwin`)
 - Admin (sudo) access
-- Age private key backup (1Password / encrypted USB / paper) — required to decrypt SSH and GPG keys on a new machine
+- Age private key backup (Proton Pass / encrypted USB / paper) — required to decrypt SSH and GPG keys on a new machine
 
 ## Bootstrap a new machine
 
