@@ -32,6 +32,7 @@
         ca = "commit -a";
         ps = "!git push origin $(git rev-parse --abbrev-ref HEAD)";
         pl = "!git pull origin $(git rev-parse --abbrev-ref HEAD)";
+        cm = "!git co main && git pl";
         st = "status";
         br = "branch";
         ba = "branch -a";
