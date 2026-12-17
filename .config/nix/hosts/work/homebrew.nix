@@ -9,9 +9,9 @@
 
     casks = [
       "blackhole-2ch"
-      "cursor"
       "devin-cli"
       "grok-bot"
+      "grok-build-app"
       "openvpn-connect"
       "stablyai/orca/orca"
     ];
