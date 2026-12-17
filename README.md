@@ -137,7 +137,7 @@ User (Home Manager):
 - Shell — zsh (autosuggestions, fast-syntax-highlighting, zsh-abbr), starship (prompt)
 - Git stack — git (with GPG signing), gh
 - Terminal — bat, eza
-- Editors / runtimes — vim, mise, bun, uv
+- Runtimes — mise, bun, uv
 - Workflow — fzf, direnv, ssh, gpg + pinentry-mac
 - Symlinks — Karabiner, Zed, Claude, Codex
 

@@ -11,8 +11,6 @@
     uv
     shellcheck
 
-    vim
-
     bat
     eza
     zsh-completions
