@@ -17,7 +17,6 @@
       "Write",
       "WebFetch",
       "WebSearch",
-      "mcp__plugin_base_serena__*",
       "mcp__claude-in-chrome__*",
       "Skill(base:*)",
       "Skill(pr-review-toolkit:*)",
@@ -32,7 +31,6 @@
       "Skill(artifact-design *)"
     ],
     "deny": [
-      "mcp__plugin_base_serena__execute_shell_command",
       "Bash(rm* -rf*)",
       "Bash(chmod* 777*)",
       "Bash(dd:*)",
