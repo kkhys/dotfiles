@@ -25,7 +25,7 @@ approvals_reviewer = "auto_review"
 
 web_search = "live"
 
-# Codex only supports vscode/vscode-insiders/windsurf/cursor here; the editor is Zed.
+# Codex only supports vscode/vscode-insiders/windsurf/cursor here.
 file_opener = "none"
 
 # Codex adds its own trailer only when a ChatGPT workspace policy asks for it;

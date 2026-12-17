@@ -14,7 +14,6 @@ let
   # writes assets/ and automatic_backups/ into this repo.
   configFiles = [
     "karabiner"
-    "zed/settings.json"
   ];
 
   claudeSettingsFile = if hostSpec.isWork then "settings-work.json" else "settings.json";
