@@ -35,9 +35,5 @@ in
     ".claude/statusline-command.sh".source = mkLink ".config/claude/statusline-command.sh";
     ".claude/settings.json".source = mkLink ".config/claude/${claudeSettingsFile}";
     ".ssh/id_ed25519_github.pub".source = mkLink ".config/nix/secrets/id_ed25519_github.pub";
-  }
-  // lib.optionalAttrs hostSpec.isWork {
-    # Hex writes through this link (Settings, `hex settings set`), like Codex.
-    "Library/Application Support/hex/settings.json".source = mkLink ".config/hex/settings.json";
   };
 }

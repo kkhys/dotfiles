@@ -18,7 +18,7 @@ Host scoping comes from which host imports the file — no `lib.mkIf` needed. Us
 
 ## Add a Homebrew tap
 
-A package from a third-party tap needs the tap registered first, in three places (see `anomalyco/tap/hex` for a worked example):
+A package from a third-party tap needs the tap registered first, in three places (see `stablyai/orca/orca` for a worked example):
 
 1. `.config/nix/flake.nix` — a `flake = false` input pointing at the `homebrew-<name>` repository
 2. `.config/nix/darwin/homebrew.nix` — the repository-to-input mapping in `nix-homebrew.taps` (`homebrew.taps` is derived from it)
