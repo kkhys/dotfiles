@@ -17,7 +17,6 @@
       "Write",
       "WebFetch",
       "WebSearch",
-      "mcp__plugin_base_serena__*",
       "mcp__claude-in-chrome__*",
       "mcp__plugin_Notion_notion__*",
       "mcp__plugin_slack_slack__slack_read_*",
@@ -44,7 +43,6 @@
       "Skill(artifact-design *)"
     ],
     "deny": [
-      "mcp__plugin_base_serena__execute_shell_command",
       "Bash(rm* -rf*)",
       "Bash(chmod* 777*)",
       "Bash(dd:*)",
