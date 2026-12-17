@@ -4,7 +4,6 @@
   homebrew = {
     brews = [
       "ffmpeg"
-      "xcodes"
     ];
 
     casks = [
@@ -14,7 +13,6 @@
       "jabra-direct"
       "zed"
       "cleanshot"
-      "anomalyco/tap/hex"
     ];
   };
 }
