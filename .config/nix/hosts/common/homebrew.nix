@@ -12,6 +12,7 @@
       "logi-options+"
       "jabra-direct"
       "cleanshot"
+      "rex-app"
     ];
   };
 }
