@@ -9,7 +9,6 @@
     ];
 
     casks = [
-      "anomalyco/tap/hex"
       "blackhole-2ch"
       "cursor"
       "devin-cli"
