@@ -5,7 +5,6 @@
     brews = [
       "datadog-labs/pack/pup"
       "keeper-commander"
-      "xcodes"
     ];
 
     casks = [
