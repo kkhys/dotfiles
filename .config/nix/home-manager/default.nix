@@ -6,6 +6,7 @@
     ./packages.nix
     ./skills.nix
     ./programs/bun.nix
+    ./programs/codex.nix
     ./programs/direnv.nix
     ./programs/fzf.nix
     ./programs/gh.nix
