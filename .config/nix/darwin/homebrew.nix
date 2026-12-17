@@ -30,9 +30,9 @@
       "homebrew/homebrew-core" = inputs.homebrew-core;
       "homebrew/homebrew-cask" = inputs.homebrew-cask;
       "datadog-labs/homebrew-pack" = inputs.homebrew-datadog;
-      "anomalyco/homebrew-tap" = inputs.homebrew-anomalyco;
     }
     // lib.optionalAttrs config.hostSpec.isWork {
+      "anomalyco/homebrew-tap" = inputs.homebrew-anomalyco;
       "stablyai/homebrew-orca" = inputs.homebrew-orca;
     };
     mutableTaps = true;

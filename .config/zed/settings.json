@@ -26,9 +26,6 @@
     },
     "codex-acp": {
       "type": "registry"
-    },
-    "pi-acp": {
-      "type": "registry"
     }
   },
   "autosave": {
