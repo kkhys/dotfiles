@@ -28,7 +28,8 @@
       "Skill(gh-pr-artifact *)",
       "Skill(claude-in-chrome *)",
       "Skill(claude-api *)",
-      "Skill(artifact-design *)"
+      "Skill(artifact-design *)",
+      "Skill(security-review *)"
     ],
     "deny": [
       "Bash(rm* -rf*)",
@@ -75,7 +76,6 @@
       "Bash(npm uninstall:*)",
       "Bash(npm remove:*)",
       "Bash(git clean:*)",
-      "Bash(gh* pr merge*)",
       "Bash(gh gist create:*)",
       "Bash(npm* publish*)",
       "Bash(pnpm* publish*)"

@@ -40,7 +40,8 @@
       "Skill(gh-pr-artifact *)",
       "Skill(claude-in-chrome *)",
       "Skill(claude-api *)",
-      "Skill(artifact-design *)"
+      "Skill(artifact-design *)",
+      "Skill(security-review *)"
     ],
     "deny": [
       "Bash(rm* -rf*)",
@@ -73,7 +74,10 @@
       "Bash(rm* -fr*)",
       "Bash(rm* -r -f*)",
       "Bash(rm* -f -r*)",
-      "Bash(rm* --recursive*)"
+      "Bash(rm* --recursive*)",
+      "Bash(gh pr merge*)",
+      "Bash(gh -R* pr merge*)",
+      "Bash(gh --repo* pr merge*)"
     ],
     "ask": [
       "Bash(git push* --force *)",
@@ -87,7 +91,6 @@
       "Bash(npm uninstall:*)",
       "Bash(npm remove:*)",
       "Bash(git clean:*)",
-      "Bash(gh* pr merge*)",
       "Bash(gh gist create:*)",
       "Bash(npm* publish*)",
       "Bash(pnpm* publish*)",
