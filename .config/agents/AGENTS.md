@@ -14,7 +14,6 @@
 - Keep the codebase's layers, interfaces and conventions, and the shape the platform already gives a value. An abstraction, option, config or dependency earns its place only when the task needs it now
 - Bug fix: grep every caller first, then fix the root cause once in the shared code. Moved or merged code keeps its validation and error handling
 - Between options of equal size, take the one that is correct on edge cases
-- Mark a deliberate shortcut with a comment in this form: `shortcut: <the limit>, <when to upgrade>`
 - Never cut: validation at trust boundaries, error handling that prevents data loss, security, accessibility, anything the user asked for
 
 ## Code comments
