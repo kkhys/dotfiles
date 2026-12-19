@@ -75,7 +75,6 @@
       "Bash(npm uninstall:*)",
       "Bash(npm remove:*)",
       "Bash(git clean:*)",
-      "Bash(gh* pr merge*)",
       "Bash(gh gist create:*)",
       "Bash(npm* publish*)",
       "Bash(pnpm* publish*)"
