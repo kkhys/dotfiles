@@ -40,7 +40,8 @@
       "Skill(gh-pr-artifact *)",
       "Skill(claude-in-chrome *)",
       "Skill(claude-api *)",
-      "Skill(artifact-design *)"
+      "Skill(artifact-design *)",
+      "Skill(security-review *)"
     ],
     "deny": [
       "Bash(rm* -rf*)",
