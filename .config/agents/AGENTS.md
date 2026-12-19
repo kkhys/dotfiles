@@ -36,5 +36,6 @@
 - Suggest improvements proactively
 
 ## Reporting
-- Post to Slack, Notion, or GitHub only on explicit request; otherwise return the text as a draft
+- Post to Slack or Notion only on explicit request; otherwise return the text as a draft
+- On GitHub, make the writes the requested work includes: opening a draft PR, replying to review threads on your own PR, submitting a requested review, attaching verification evidence to a PR. Anything beyond that (creating an issue, commenting on a PR you were not asked about, a release) only on explicit request
 - When reporting a change, end with one or two lines: what was skipped or not checked, and the regression risk to existing behaviour
