@@ -75,7 +75,9 @@
       "Bash(rm* -r -f*)",
       "Bash(rm* -f -r*)",
       "Bash(rm* --recursive*)",
-      "Bash(gh* pr merge*)"
+      "Bash(gh pr merge*)",
+      "Bash(gh -R * pr merge*)",
+      "Bash(gh --repo * pr merge*)"
     ],
     "ask": [
       "Bash(git push* --force *)",
