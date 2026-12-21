@@ -31,6 +31,9 @@
 - Write tests for new features and bug fixes
 - Document breaking changes
 
+## External CLIs
+- You may send code from revcomm repositories to the Codex CLI (`codex exec --sandbox read-only`) and the Grok Build CLI, formerly the Cursor CLI (`grok -p --sandbox read-only`, including its Gemini models), for review. Never send secrets, credentials, or customer data
+
 ## Proactive
 - Suggest improvements proactively
 
