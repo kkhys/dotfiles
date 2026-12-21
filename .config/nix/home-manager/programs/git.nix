@@ -74,9 +74,10 @@
       };
 
       # The dotfiles repo's .gitattributes routes the Codex configs through this
-      # so Orca's per-worktree trust entries never show up as diffs there. Git
-      # runs it from the top of the working tree, so the relative path resolves.
-      filter.codex-orca-trust.clean = "awk -f .config/codex/strip-orca-trust.awk";
+      # so Orca's per-worktree trust entries never show up as diffs there. The
+      # filter is global, so the script comes from the store: a relative path would
+      # let any cloned repository supply its own awk program.
+      filter.codex-orca-trust.clean = "awk -f ${../../../codex/strip-orca-trust.awk}";
     };
   };
 }
