@@ -1,4 +1,4 @@
-{ hostSpec, lib, ... }:
+{ hostSpec, ... }:
 
 {
   programs.git = {
@@ -76,10 +76,7 @@
       # The dotfiles repo's .gitattributes routes the Codex configs through this
       # so Orca's per-worktree trust entries never show up as diffs there. Git
       # runs it from the top of the working tree, so the relative path resolves.
-      # Work only, like Orca itself; git ignores the attribute where it is undefined.
-      filter = lib.optionalAttrs hostSpec.isWork {
-        codex-orca-trust.clean = "awk -f .config/codex/strip-orca-trust.awk";
-      };
+      filter.codex-orca-trust.clean = "awk -f .config/codex/strip-orca-trust.awk";
     };
   };
 }

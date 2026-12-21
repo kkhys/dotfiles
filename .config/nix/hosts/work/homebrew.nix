@@ -10,7 +10,6 @@
       "blackhole-2ch"
       "grok-bot"
       "grok-build"
-      "stablyai/orca/orca"
     ];
   };
 }
