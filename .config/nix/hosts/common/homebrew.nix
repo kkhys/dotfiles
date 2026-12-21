@@ -13,6 +13,7 @@
       "jabra-direct"
       "cleanshot"
       "rex-app"
+      "stablyai/orca/orca"
     ];
   };
 }
