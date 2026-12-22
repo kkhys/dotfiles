@@ -37,6 +37,10 @@ service_tier = "fast"
 
 [sandbox_workspace_write]
 network_access = false
+# The base plugin keeps its progress notes, decision logs and reflect log
+# here. Outside the workspace the sandbox refuses every write, and each one
+# would ask for an escalation.
+writable_roots = ["~/.local/state/base-mode-codex"]
 
 [features]
 # Off by default today; pinned so a default flip cannot start storing memories.

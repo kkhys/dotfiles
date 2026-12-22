@@ -8,7 +8,10 @@
 # so the settings down to [plugins] are repeated in config-work.toml: change them in
 # both.
 
-# No model or model_reasoning_effort: /model writes them.
+# No model: /model writes it. The effort is pinned because the base plugin
+# needs it: on medium a session ended its turn before the commit in five runs
+# of five, on high it went through to the draft PR (kkhys/codex-plugins).
+model_reasoning_effort = "high"
 personality = "pragmatic"
 
 # Pinned so an upstream default change cannot quietly widen what the agent may do.
@@ -34,6 +37,10 @@ developer_instructions = "End every commit message with the trailer `Co-authored
 
 [sandbox_workspace_write]
 network_access = false
+# The base plugin keeps its progress notes, decision logs and reflect log
+# here. Outside the workspace the sandbox refuses every write, and each one
+# would ask for an escalation.
+writable_roots = ["~/.local/state/base-mode-codex"]
 
 [features]
 # Off by default today; pinned so a default flip cannot start storing memories.
