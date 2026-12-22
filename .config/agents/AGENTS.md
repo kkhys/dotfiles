@@ -32,7 +32,7 @@
 - Document breaking changes
 
 ## External CLIs
-- You may send code from revcomm repositories to the Codex CLI (`codex exec --sandbox read-only`) and the Grok Build CLI, formerly the Cursor CLI (`grok -p --sandbox read-only`, including its Gemini models), for review. Never send secrets, credentials, or customer data
+- You may send code from revcomm repositories to the Codex CLI (`codex exec --sandbox read-only`), the Claude Code CLI (`claude -p`, with its Bash sandboxed) and the Grok Build CLI, formerly the Cursor CLI (`grok -p --sandbox read-only`, including its Gemini models), for review. Never send secrets, credentials, or customer data
 
 ## Proactive
 - Suggest improvements proactively
