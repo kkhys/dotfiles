@@ -1,4 +1,9 @@
-{ pkgs, ... }:
+{
+  lib,
+  pkgs,
+  hostSpec,
+  ...
+}:
 
 {
   home.packages = with pkgs; [
@@ -16,5 +21,8 @@
     zsh-completions
 
     jq
+  ]
+  ++ lib.optionals hostSpec.isWork [
+    pkgs.keeper-commander
   ];
 }
