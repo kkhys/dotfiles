@@ -78,7 +78,15 @@
       "Bash(rm* --recursive*)",
       "Bash(gh pr merge*)",
       "Bash(gh -R* pr merge*)",
-      "Bash(gh --repo* pr merge*)"
+      "Bash(gh --repo* pr merge*)",
+      "Bash(keeper*)",
+      "Bash(*/keeper *)",
+      "Bash(*keeper-field.py*)",
+      "Bash(*miitel-login/refresh.sh*)",
+      "Read(~/.keeper/**)",
+      "Read(~/Library/Application Support/.keeper/**)",
+      "Edit(~/.keeper/**)",
+      "Edit(~/Library/Application Support/.keeper/**)"
     ],
     "ask": [
       "Bash(git push* --force *)",
