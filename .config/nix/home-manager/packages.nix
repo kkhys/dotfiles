@@ -23,7 +23,6 @@
     jq
   ]
   ++ lib.optionals hostSpec.isWork [
-    # The saved MiiTel test logins are refreshed with passwords read from Keeper.
     pkgs.keeper-commander
   ];
 }
